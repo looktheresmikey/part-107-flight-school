@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#132e2c">
+  <meta name="description" content="Study for the FAA Part 107 remote pilot knowledge test with eight lessons, chart drills and timed practice exams.">
+  <link rel="icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAA60lEQVR42u1XOxKEMAgN1J7K0lts7XmsvcWWnsrerTLjsEE+ZsFi6XTm8V6SRwhQGnG8X0f5QcC0wte/COIrIRhNTrkwmpyKwJIckLH6c4g7MMxbGebNnFiLQynJvoxlX0aTCAsOpSQ1tCKsuHQTsgKocrqyXjixCmoyLglHIOG6lOF5pZrd6eoBaixPqboFcGQeEdiL3CsCe5J7RJgEaI1mMaT5CKTk1mpwmZAj8ZSiuxtSMvod0g0raYtc2w3Zm7B1xWr6gRX374a3u+FdXP6jtDUuhT3JpxWeYcKMXaiceDW5RgynkD2efwBkVK/KoLFosAAAAABJRU5ErkJggg==">
+  <title>Part 107 Flight School</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="rules.js"></script>
+  <script defer src="airspace-weather.js"></script>
+  <script defer src="operations.js"></script>
+  <script defer src="course.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="mast-inner">
+      <a class="brand" href="#home" aria-label="Part 107 Flight School home"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i><b></b></span><span>FLIGHT SCHOOL<small>PART 107</small></span></a>
+      <nav aria-label="Main navigation" class="main-nav"><a href="#home" data-tab="home">Study plan</a><a href="#learn" data-tab="learn">Lessons</a><a href="#practice" data-tab="practice">Practice</a><a href="#reference" data-tab="reference">Reference</a></nav>
+      <label class="profile"><span class="profile-label">Profile</span><select id="profile" aria-label="Study profile"><option value="one">Pilot 1</option><option value="two">Pilot 2</option></select></label>
+    </div>
+  </header>
+  <main class="shell" id="main" tabindex="-1"></main>
+  <noscript><p class="shell">Enable JavaScript to open the guide and practice tests.</p></noscript>
+  <footer class="site-footer shell"><a href="#home">PART 107 FLIGHT SCHOOL</a><span>FAA sources checked December 11, 2026</span></footer>
+  <template id="cover-template">
+    <section class="cover" aria-labelledby="cover-heading">
+      <div class="cover-art" aria-hidden="true"></div>
+      <div class="cover-content">
+        <p class="eyebrow"><span class="status-bar"></span> FAA REMOTE PILOT CERTIFICATE</p>
+        <h1 id="cover-heading">PART 107<br>FLIGHT SCHOOL</h1>
+        <p class="cover-description">A two-week study plan for the FAA drone pilot knowledge test. Work through the lessons, read real charts, and practice under exam conditions.</p>
+        <div class="actions"><a class="button primary continue" href="#learn/rules">Start studying</a><a class="button ghost" href="#practice">Practice tests</a></div>
+      </div>
+      <span class="cover-note" aria-hidden="true">UNMANNED AIRCRAFT GENERAL · SMALL</span>
+    </section>
+  </template>
+</body>
+</html>
